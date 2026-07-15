@@ -1,0 +1,533 @@
+/* FORCER LE MODE CLAIR */
+        :root {
+            /* 🎨 Nouvelles Couleurs - Theme Clair */
+            --primary: #a3d044;           /* Vert lime - primaire */
+            --secondary: #9237d4;         /* Violet - secondaire */
+            
+            --primary-soft: rgba(163, 208, 68, 0.1);
+            --secondary-soft: rgba(146, 55, 212, 0.1);
+            
+            --bg-light: #ffffff;          /* Fond blanc */
+            --bg-lighter: #f8f9fa;        /* Fond gris très clair */
+            --bg-card: #ffffff;           /* Cartes blanches */
+            
+            --text-dark: #1a1a1a;         /* Texte principal sombre */
+            --text-gray: #666666;         /* Texte secondaire gris */
+            
+            --border-color: rgba(146, 55, 212, 0.15);
+            --transition-speed: 0.3s;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif !important;
+            background-color: var(--bg-light) !important;
+            color: var(--text-dark) !important;
+            overflow-x: hidden;
+        }
+
+        /* =============================================
+           HERO SECTION - VERSION CLAIRE
+           ============================================= */
+        .sponsors-hero {
+            background: linear-gradient(135deg, #f0f4ff 0%, #fef7ff 100%);
+            padding: 140px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sponsors-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(146, 55, 212, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        /* =============================================
+           BENEFIT CARDS - VERSION CLAIRE
+           ============================================= */
+        .benefit-card {
+            background: var(--bg-card);
+            border: 2px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            height: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 12px 40px rgba(163, 208, 68, 0.2);
+        }
+
+        .benefit-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--secondary-soft), var(--primary-soft));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            border: 2px solid var(--border-color);
+        }
+
+        /* =============================================
+           STATS SECTION - VERSION CLAIRE
+           ============================================= */
+        .stat-box {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .stat-box i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .stat-box h3 {
+            font-family: 'Poppins', cursive;
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        /* =============================================
+           SPONSORSHIP PACKAGES - VERSION CLAIRE
+           ============================================= */
+        .package-card {
+            background: var(--bg-card);
+            border: 2px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            transition: all 0.3s ease;
+            height: 100%;
+            position: relative;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(163, 208, 68, 0.2);
+        }
+        #package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(163, 208, 68, 0.2);
+        }
+
+        .package-card.featured {
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(163, 208, 68, 0.2);
+        }
+
+        .package-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .package-price {
+            font-family: 'Poppins', cursive;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+
+        .package-features {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0;
+        }
+
+        .package-features li {
+            padding: 0.75rem 0;
+            color: var(--text-gray);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .package-features i {
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        /* =============================================
+           SPONSOR LOGOS - VERSION CLAIRE
+           ============================================= */
+        .sponsor-logo-card {
+            background: var(--bg-card);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .sponsor-logo-card:hover {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .sponsor-placeholder {
+            text-align: center;
+            color: var(--text-gray);
+        }
+
+        .sponsor-placeholder i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        /* =============================================
+           TESTIMONIAL CARDS - VERSION CLAIRE
+           ============================================= */
+        .testimonial-card {
+            background: var(--bg-card);
+            border: 2px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            height: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .quote-mark {
+            color: var(--secondary);
+            font-size: 3rem;
+            line-height: 1;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--border-color);
+        }
+
+        .author-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary-soft), var(--primary-soft));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        /* =============================================
+           CTA SECTION - VERSION CLAIRE
+           ============================================= */
+        .cta-section {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            padding: 80px 0;
+            position: relative;
+        }
+
+        /* =============================================
+           BUTTONS
+           ============================================= */
+        .btn-primary-modern {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border: none;
+            color: white;
+            padding: 0.875rem 2.5rem;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary-modern:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(163, 208, 68, 0.3);
+            color: white;
+        }
+
+        .btn-secondary-modern {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            padding: 0.875rem 2.5rem;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-secondary-modern:hover {
+            background: white;
+            color: var(--secondary);
+            transform: translateY(-2px);
+        }
+
+        /* =============================================
+           UTILITIES
+           ============================================= */
+        .section-title {
+            font-family: 'Poppins', cursive;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-spacing {
+            padding: 80px 0;
+        }
+
+        .lead {
+            color: var(--text-gray) !important;
+        }
+
+        /* Navigation - VERSION CLAIRE */
+        .navbar-custom {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(146, 55, 212, 0.15) !important;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: all var(--transition-speed) ease;
+            z-index: 1000;
+        }
+
+        .logo-group i {
+            color: var(--primary) !important;
+        }
+
+        .team-number-nav {
+            color: var(--primary) !important;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: block;
+        }
+
+        .team-name-nav {
+            color: var(--secondary) !important;
+            font-family: 'Poppins', cursive;
+            font-weight: 900;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .nav-link-custom {
+            color: var(--text-dark) !important;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .nav-link-custom::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            transition: width var(--transition-speed) ease;
+        }
+
+        .nav-link-custom:hover,
+        .nav-link-custom:focus {
+            color: var(--secondary) !important;
+        }
+
+        .nav-link-custom:hover::before,
+        .nav-link-custom.active::before {
+            width: 100%;
+        }
+
+        .nav-link-custom.active {
+            color: var(--secondary) !important;
+        }
+
+        .btn-hamburger {
+            background: transparent !important;
+            border: 2px solid var(--secondary) !important;
+            color: var(--primary) !important;
+            font-size: 1.5rem;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .btn-hamburger:hover {
+            background: var(--secondary) !important;
+            color: white !important;
+        }
+
+        .btn-language {
+            background: transparent !important;
+            border: 2px solid var(--secondary) !important;
+            color: var(--secondary) !important;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+
+        .mobile-menu {
+            display: none;
+            background: rgba(255, 255, 255, 0.98) !important;
+            padding: 1rem;
+            border-top: 2px solid var(--secondary);
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        .mobile-link {
+            display: block;
+            color: var(--text-dark) !important;
+            text-decoration: none;
+            padding: 1rem;
+            margin: 0.5rem 0;
+            border-radius: 8px;
+            transition: all var(--transition-speed) ease;
+            font-weight: 500;
+        }
+
+        .mobile-link:hover,
+        .mobile-link.active {
+            background: linear-gradient(135deg, var(--secondary), var(--primary)) !important;
+            color: white !important;
+            transform: translateX(10px);
+        }
+
+        /* Footer - VERSION CLAIRE */
+        .footer-custom {
+            background: var(--bg-lighter) !important;
+            border-top: 2px solid rgba(146, 55, 212, 0.15);
+        }
+
+        .text-gray {
+            color: var(--text-gray) !important;
+        }
+
+        .footer-link {
+            color: var(--text-gray) !important;
+            text-decoration: none;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .footer-link:hover {
+            color: var(--secondary) !important;
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--secondary-soft);
+            border: 2px solid var(--border-color);
+            border-radius: 50%;
+            color: var(--secondary);
+            text-decoration: none;
+            transition: all var(--transition-speed) ease;
+            font-size: 1.2rem;
+        }
+
+        .social-icon:hover {
+            background: var(--secondary);
+            color: white;
+            transform: translateY(-5px) rotate(10deg);
+            box-shadow: 0 5px 20px rgba(146, 55, 212, 0.3);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 999;
+            transition: all var(--transition-speed) ease;
+            box-shadow: 0 4px 15px rgba(146, 55, 212, 0.3);
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(146, 55, 212, 0.5);
+        }
+
+        /* =============================================
+           RESPONSIVE
+           ============================================= */
+        @media (max-width: 768px) {
+            .sponsors-hero {
+                padding: 100px 0 60px;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .package-price {
+                font-size: 2rem;
+            }
+        }

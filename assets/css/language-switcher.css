@@ -1,0 +1,79 @@
+/* ===== LANGUAGE SWITCHER BUTTON ===== */
+.language-switcher {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, rgba(139, 61, 255, 0.9), rgba(90, 28, 184, 0.9));
+    border: 2px solid rgba(0, 255, 136, 0.3);
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(139, 61, 255, 0.4);
+    cursor: pointer;
+}
+
+.lang-btn:hover {
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.9), rgba(0, 204, 106, 0.9));
+    border-color: rgba(139, 61, 255, 0.5);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 25px rgba(0, 255, 136, 0.5);
+    color: white;
+}
+
+.lang-btn i {
+    font-size: 18px;
+}
+
+.lang-flag {
+    font-size: 20px;
+}
+
+/* Animation pulse */
+@keyframes pulse-lang {
+    0%, 100% {
+        box-shadow: 0 4px 15px rgba(139, 61, 255, 0.4);
+    }
+    50% {
+        box-shadow: 0 4px 25px rgba(0, 255, 136, 0.6);
+    }
+}
+
+.lang-btn {
+    animation: pulse-lang 3s infinite;
+}
+
+.lang-btn:hover {
+    animation: none;
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+    .language-switcher {
+        top: 80px;
+        right: 15px;
+    }
+
+    .lang-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .lang-text {
+        display: none; /* Masquer le texte sur mobile */
+    }
+
+    .lang-flag {
+        font-size: 22px;
+    }
+}

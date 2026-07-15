@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Coming Soon | Team Matrix #11098</title>
+    <meta name="description" content="Exciting new content is on the way! Team Matrix #11098 is working on something special.">
+    <meta name="keywords" content="Team Matrix, 11098, FRC, Coming Soon">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://teammatrix11098.ma/soon.html">
+    <meta property="og:title" content="Coming Soon | Team Matrix #11098">
+    <meta property="og:description" content="Exciting new content is on the way!">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.svg">
+    
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #a3d044;
+            --secondary: #9237d4;
+            --primary-soft: rgba(163, 208, 68, 0.1);
+            --secondary-soft: rgba(146, 55, 212, 0.1);
+            --bg-light: #ffffff;
+            --bg-lighter: #f8f9fa;
+            --text-dark: #1a1a1a;
+            --text-gray: #666666;
+            --border-color: rgba(146, 55, 212, 0.15);
+            --transition-speed: 0.3s;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ========== NAVIGATION ========== */
+        .navbar-custom {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: all var(--transition-speed) ease;
+            z-index: 1000;
+        }
+
+        .team-number-nav {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: block;
+        }
+
+        .team-name-nav {
+            color: var(--secondary);
+            font-family: 'Poppins', cursive;
+            font-weight: 900;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .nav-link-custom {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .nav-link-custom::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            transition: width var(--transition-speed) ease;
+        }
+
+        .nav-link-custom:hover,
+        .nav-link-custom:focus {
+            color: var(--secondary);
+        }
+
+        .nav-link-custom:hover::before {
+            width: 100%;
+        }
+
+        /* ========== MAIN CONTENT ========== */
+        .main-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 140px 20px 80px;
+            position: relative;
+            background: linear-gradient(135deg, #f0f4ff 0%, #fef7ff 100%);
+            overflow: hidden;
+        }
+
+        /* Animated Background */
+        .bg-animation {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            opacity: 0.4;
+        }
+
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .shape-1 {
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            top: -100px;
+            left: -100px;
+            animation-delay: 0s;
+        }
+
+        .shape-2 {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, var(--primary), #22c55e);
+            bottom: -50px;
+            right: -50px;
+            animation-delay: 7s;
+        }
+
+        .shape-3 {
+            width: 250px;
+            height: 250px;
+            background: linear-gradient(135deg, #ff6bcb, var(--secondary));
+            top: 50%;
+            right: 10%;
+            animation-delay: 14s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(30px, -30px) scale(1.1);
+            }
+            66% {
+                transform: translate(-20px, 20px) scale(0.9);
+            }
+        }
+
+        /* Content */
+        .soon-content {
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+        }
+
+        .soon-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 2rem;
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+            color: white;
+            box-shadow: 0 20px 60px rgba(146, 55, 212, 0.3);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        .soon-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: rgba(146, 55, 212, 0.1);
+            border: 2px solid var(--border-color);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .soon-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .soon-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-gray);
+            margin-bottom: 3rem;
+            line-height: 1.6;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            max-width: 500px;
+            margin: 0 auto 3rem;
+        }
+
+        .progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .custom-progress {
+            height: 12px;
+            background: rgba(146, 55, 212, 0.1);
+            border-radius: 50px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-bar-animated {
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            border-radius: 50px;
+            width: 75%;
+            animation: progressAnimation 2s ease-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .progress-bar-animated::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes progressAnimation {
+            from { width: 0; }
+            to { width: 75%; }
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        /* CTA Buttons */
+        .soon-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-gradient {
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary-gradient {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            color: white;
+            box-shadow: 0 10px 30px rgba(146, 55, 212, 0.3);
+        }
+
+        .btn-primary-gradient:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(146, 55, 212, 0.4);
+            color: white;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--secondary);
+            border: 2px solid var(--border-color);
+        }
+
+        .btn-outline:hover {
+            background: var(--secondary-soft);
+            border-color: var(--secondary);
+            color: var(--secondary);
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1rem;
+            background: var(--secondary-soft);
+            border: 2px solid var(--border-color);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--secondary);
+            transition: all 0.3s;
+        }
+
+        .feature-item:hover .feature-icon {
+            background: linear-gradient(135deg, var(--secondary), var(--primary));
+            color: white;
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .feature-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .feature-desc {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+        }
+
+        /* ========== FOOTER ========== */
+        .footer-custom {
+            background: var(--bg-lighter);
+            border-top: 2px solid var(--border-color);
+            margin-top: auto;
+        }
+
+        .footer-link {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .footer-link:hover {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--secondary-soft);
+            border: 2px solid var(--border-color);
+            border-radius: 50%;
+            color: var(--secondary);
+            text-decoration: none;
+            transition: all var(--transition-speed) ease;
+            font-size: 1.2rem;
+        }
+
+        .social-icon:hover {
+            background: var(--secondary);
+            color: white;
+            transform: translateY(-5px) rotate(10deg);
+            box-shadow: 0 5px 20px rgba(146, 55, 212, 0.3);
+        }
+
+        .text-gray {
+            color: var(--text-gray);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            .main-wrapper {
+                padding: 120px 15px 60px;
+            }
+
+            .soon-title {
+                font-size: 2rem;
+            }
+
+            .soon-subtitle {
+                font-size: 1rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar-custom fixed-top">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center py-3">
+                <div class="logo-group d-flex align-items-center gap-2">
+                    <img style="max-height: 80px; max-width: 180px; object-fit: contain;" src="../photos/logo d'equipe/logo_equipe.jpeg">
+                </div>
+
+                <div class="d-none d-lg-flex gap-4 align-items-center">
+                    <a href="index.html" class="nav-link-custom"><i class="fas fa-home me-2"></i>Home</a>
+                    <a href="about.html" class="nav-link-custom"><i class="fas fa-users me-2"></i>About</a>
+                    <a href="team.html" class="nav-link-custom"><i class="fas fa-user-friends me-2"></i>Team</a>
+                    <a href="sponsors.html" class="nav-link-custom"><i class="fas fa-handshake me-2"></i>Sponsors</a>
+                    <a href="contact.html" class="nav-link-custom"><i class="fas fa-envelope me-2"></i>Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-wrapper">
+        <!-- Animated Background -->
+        <div class="bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+
+        <div class="soon-content">
+            <!-- Icon -->
+            <div class="soon-icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+
+            <!-- Badge -->
+            <div class="soon-badge">
+                <i class="fas fa-tools me-2"></i>Work in Progress
+            </div>
+
+            <!-- Title -->
+            <h1 class="soon-title">
+                Something <span class="gradient-text">Amazing</span><br>
+                is Coming Soon
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="soon-subtitle">
+                We're working hard to bring you an incredible new experience.<br>
+                Stay tuned for updates from Team Matrix #11098!
+            </p>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-label">
+                    <span>Development Progress</span>
+                    <span>75%</span>
+                </div>
+                <div class="custom-progress">
+                    <div class="progress-bar-animated"></div>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="soon-actions">
+                <a href="index.html" class="btn-gradient btn-primary-gradient">
+                    <i class="fas fa-home"></i>
+                    Back to Home
+                </a>
+                
+            </div>
+
+            <!-- Features -->
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">Fast & Powerful</h3>
+                    <p class="feature-desc">Optimized for performance</p>
+                </div>
+
+
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Fully Responsive</h3>
+                    <p class="feature-desc">Works on all devices</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Made with Love</h3>
+                    <p class="feature-desc">By Team Matrix in Casablanca</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-custom py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="mb-3">
+                        <span class="team-number-nav">#11098</span>
+                        <span class="team-name-nav">MATRIX</span>
+                    </h3>
+                    <p class="text-gray mb-3">Morocco's first FRC team building the future of robotics.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/matrix.frc" class="social-icon" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@matrix.frc" class="social-icon" aria-label="Tiktok" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/showcase/matrixfrc/" class="social-icon" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/@matrixFRC" class="social-icon" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="footer-link">About</a></li>
+                        <li class="mb-2"><a href="team.html" class="footer-link">Team</a></li>
+                        <li class="mb-2"><a href="sponsors.html" class="footer-link">Sponsors</a></li>
+                        <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Resources</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="soon.html" class="footer-link">Press Kit</a></li>
+                        <li class="mb-2"><a href="soon.html" class="footer-link">Media Gallery</a></li>
+                        <li class="mb-2"><a href="soon.html" class="footer-link">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Contact</h5>
+                    <ul class="list-unstyled text-gray">
+                        <li class="mb-3">
+                            <i class="fas fa-map-marker-alt me-2" style="color: var(--secondary);"></i>
+                            11, Angle Rue Chatilla et Saria Bnou Zounaim, Palmier, Casablanca, Morocco
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-envelope me-2" style="color: var(--secondary);"></i>
+                            <a href="mailto:matrix.frcteam@gmail.com" class="footer-link">
+                                matrix.frcteam@gmail.com
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-phone me-2" style="color: var(--secondary);"></i>
+                            <a href="tel:+212776660410" class="footer-link">
+                                +212 776-660410
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(146, 55, 212, 0.2); margin: 2.5rem 0;">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="text-gray mb-0">&copy; 2026 Team Matrix #11098. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="text-gray mb-0">
+                        Made with <span style="color: var(--secondary);">❤</span> in Casablanca
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+rmdir /s /q .git
+git init
+git config --global user.name "tahabicho"
+git config --global user.email "bichounataha@gmail.com"
+git remote add origin https://github.com/tahabicho/FRC-Website.git
+git add .
+git commit -m "Réinitialisation complète : ajout de tous les fichiers"
+git branch -M main
+git push -f origin main

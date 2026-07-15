@@ -1,0 +1,165 @@
+/* =============================================
+   OPTIMISATIONS POUR PERFORMANCE & UX
+   ============================================= */
+
+/* 1. IMAGES - Placeholder et lazy-loading */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    background: linear-gradient(90deg, #1a1a2e 25%, #2d2d4a 50%, #1a1a2e 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+img[loading="lazy"] {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+img[loading="lazy"].loaded {
+    opacity: 1;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* 2. PERFORMANCE - Réduire animations sur mobile */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* 3. AOS - Optimiser visibilité */
+[data-aos] {
+    opacity: 0;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+}
+
+/* 4. FORMULAIRE - Meilleure accessibilité */
+.form-control-custom {
+    font-size: 16px; /* Évite zoom sur iOS */
+    border: 2px solid #333;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.form-control-custom:focus {
+    outline: none;
+    border-color: var(--primary-purple);
+    box-shadow: 0 0 10px rgba(139, 61, 255, 0.5);
+}
+
+.form-control-custom::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* 5. BOUTONS - Accessibilité au clavier */
+button, a.btn-custom {
+    transition: all 0.3s ease;
+}
+
+button:focus-visible, a.btn-custom:focus-visible {
+    outline: 3px solid var(--primary-green);
+    outline-offset: 2px;
+}
+
+/* 6. MENU MOBILE - Optimisations */
+.mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.mobile-menu[aria-hidden="false"] {
+    max-height: 300px;
+}
+
+/* 7. IMAGES RESPONSIVES */
+.gallery-placeholder img,
+.sponsor-logo-placeholder img {
+    aspect-ratio: auto;
+}
+
+/* 8. OPTIMISATION FONTS */
+@font-face {
+    font-display: swap; /* Afficher le fallback immédiatement */
+}
+
+/* 9. CONTENEURS - Anti-jank */
+.section-title-main,
+.gradient-text,
+.hero-title {
+    will-change: auto; /* Éviter over-optimization */
+}
+
+/* 10. SKELETON/PLACEHOLDER LOADING */
+.gallery-placeholder,
+.sponsor-logo-placeholder {
+    background: linear-gradient(
+        90deg,
+        rgba(139, 61, 255, 0.1) 0%,
+        rgba(0, 255, 136, 0.1) 50%,
+        rgba(139, 61, 255, 0.1) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+/* 11. BACK TO TOP - Optimisé */
+#backToTop {
+    will-change: transform;
+    transition: all 0.3s ease;
+}
+
+#backToTop:hover {
+    transform: translateY(-3px);
+}
+
+/* 12. PERFORMANCE - Container queries (si navigateur supporte) */
+@supports (container-type: inline-size) {
+    .highlight-card,
+    .testimonial-card {
+        container-type: inline-size;
+    }
+}
+
+/* 13. OPTIMISATION - Réduire CLS (Cumulative Layout Shift) */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.section-title-main {
+    min-height: 3.5rem; /* Éviter déplacement du contenu */
+}
+
+/* 14. DARK MODE - Déjà optimisé pour batterie */
+/* 15. TRANSITIONS FLUIDES */
+a, button {
+    transition: color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+/* 16. SÉCURITÉ - Éviter XSS */
+img[src=""],
+img[src="#"] {
+    display: none;
+}

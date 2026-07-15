@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>À Propos | Team Matrix #11098 - Première équipe FRC du Maroc</title>
+    <meta name="description"
+        content="Découvrez la Team Matrix #11098, première équipe FRC du Maroc. Apprenez-en plus sur notre histoire, nos valeurs, nos mentors et notre mission en robotique.">
+    <meta name="keywords" content="Team Matrix, 11098, FRC, À Propos, Maroc, Robotique, FIRST">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="À Propos | Team Matrix #11098">
+    <meta property="og:description"
+        content="Première équipe FRC du Maroc - Notre histoire, nos valeurs et notre mission">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.svg">
+
+    <!-- Stylesheets -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&family=Pixelify+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/about.css">
+    <style>
+        #social-links {
+            display: flex;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'matrix-green': '#a3d044',
+                        'matrix-purple': '#9237d4',
+                        'matrix-light': '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- Lien d'accessibilité -->
+    <a href="#main-content" class="skip-link"
+        style="position: absolute; top: -40px; left: 0; background: var(--secondary); color: white; padding: 8px; text-decoration: none; z-index: 10000;">Aller
+        au contenu principal</a>
+
+    <!-- Navigation -->
+    <nav class="navbar-custom fixed-top" role="navigation" aria-label="Navigation principale">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center py-3">
+                <div class="logo-group d-flex align-items-center gap-2">
+                    <img style="max-height: 80px; max-width: 180px; object-fit: contain;"
+                        src="../photos/logo d'equipe/logo_equipe.jpeg">
+                </div>
+                <div class="d-none d-lg-flex gap-4 align-items-center" role="menubar">
+                    <a href="index.html" class="nav-link-custom" role="menuitem"><i
+                            class="fas fa-home me-2"></i>Accueil</a>
+                    <a href="about.html" class="nav-link-custom active" role="menuitem"><i
+                            class="fas fa-users me-2"></i>À Propos</a>
+                    <a href="team.html" class="nav-link-custom" role="menuitem"><i
+                            class="fas fa-user-friends me-2"></i>Équipe</a>
+                    <a href="sponsors.html" class="nav-link-custom" role="menuitem"><i
+                            class="fas fa-handshake me-2"></i>Sponsors</a>
+                    <a href="contact.html" class="nav-link-custom" role="menuitem"><i
+                            class="fas fa-envelope me-2"></i>Contact</a>
+
+                    <div class="dropdown">
+                        <button class="btn-language dropdown-toggle" type="button" id="langDropdown"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-globe me-2"></i>FR
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                            <li><a class="dropdown-item" href="../about.html">English</a></li>
+                            <li><a class="dropdown-item active" href="about.html">Français</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <button class="btn-hamburger d-lg-none" id="hamburgerBtn" aria-label="Ouvrir le menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-link"><i class="fas fa-home"></i> Accueil</a>
+            <a href="about.html" class="mobile-link active"><i class="fas fa-users"></i> À Propos</a>
+            <a href="team.html" class="mobile-link"><i class="fas fa-user-friends"></i> Équipe</a>
+            <a href="sponsors.html" class="mobile-link"><i class="fas fa-handshake"></i> Sponsors</a>
+            <a href="contact.html" class="mobile-link"><i class="fas fa-envelope"></i> Contact</a>
+            <hr class="my-2">
+            <a href="../about.html" class="mobile-link"><i class="fas fa-globe"></i> English</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- SECTION HERO -->
+        <section class="about-hero">
+            <div class="container text-center" data-aos="fade-up">
+                <div class="mb-4">
+                    <span class="badge text-white px-4 py-2"
+                        style="background: linear-gradient(135deg, var(--secondary), var(--primary)); border-radius: 30px;">
+                        <i class="fas fa-users me-2"></i>Découvrez Notre Équipe
+                    </span>
+                </div>
+
+                <h1 class="section-title mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <span class="gradient-text">À Propos de Nous</span>
+                </h1>
+
+                <p class="lead mb-4 mx-auto" data-aos="fade-up" data-aos-delay="200" style="max-width: 700px;">
+                    La compitition FRC (First Robotic Cpétition) est une compitition du robotique qui permet d'enrichir
+                    les connaissances et d'améliorer les compétences des jeunes,
+                    et tout jours .
+                    Matrix #11098 <strong style="color: var(--primary);">la première equipe FRC Maroccaine</strong>,
+                    est la pionnière de l'excellence en robotique dans le monde arabe grâce à l'innovation, la
+                    collaboration et la passion.
+                </p>
+            </div>
+        </section>
+
+        <!-- QU'EST-CE QUE FIRST ? -->
+        <section class="section-spacing" style="background: var(--bg-lighter);">
+            <div class="container">
+
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <span class="badge text-white px-4 py-2 mb-4 d-inline-block"
+                        style="background: linear-gradient(135deg, var(--secondary), var(--primary)); border-radius: 30px;">
+                        <i class="fas fa-rocket me-2"></i>Programme Mondial de Robotique
+                    </span>
+
+                    <div id="div_logo" class="d-flex justify-content-center mb-4" data-aos="fade-up"
+                        data-aos-delay="50">
+                        <div style="
+                            background: #ffffff;
+                            border-radius: 20px;
+                            padding: 20px 40px;
+                            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+                            border: 2px solid rgba(146,55,212,0.12);
+                            display: inline-flex;
+                            align-items: center;
+                            justify-content: center;
+                        ">
+                            <img src="../assets/images/first-logo.svg"
+                                alt="FIRST – For Inspiration and Recognition of Science and Technology"
+                                style="height: 70px; width: auto; object-fit: contain;">
+                        </div>
+                    </div>
+                    <script>
+                        let suprimer_logo = document.getElementById("div_logo");
+                        suprimer_logo.remove();
+                    </script>
+
+                    <h2 class="section-title mb-3" data-aos="fade-up" data-aos-delay="100">
+                        <span class="gradient-text">Qu'est-ce que FIRST ?</span>
+                    </h2>
+                    <p class="lead mx-auto" data-aos="fade-up" data-aos-delay="150"
+                        style="max-width: 750px; color: var(--text-gray);">
+                        <strong style="color: var(--text-dark);">FIRST</strong>
+                        (For Inspiration and Recognition of Science and Technology) inspire les jeunes
+                        à devenir des leaders en sciences et technologies grâce à des programmes
+                        stimulants basés sur le mentorat, développant des compétences concrètes.
+                    </p>
+
+                    <!-- STATISTIQUES FIRST -->
+                    <div class="row g-3 justify-content-center mt-4 mb-2" data-aos="fade-up" data-aos-delay="200">
+                        <div class="col-auto">
+                            <div
+                                style="background: white; border-radius: 14px; padding: 14px 24px;
+                                        box-shadow: 0 4px 15px rgba(0,0,0,0.07); border: 1px solid var(--border-color);">
+                                <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary);">110+</div>
+                                <div style="font-size: 0.78rem; color: var(--text-gray);">Pays</div>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div
+                                style="background: white; border-radius: 14px; padding: 14px 24px;
+                                        box-shadow: 0 4px 15px rgba(0,0,0,0.07); border: 1px solid var(--border-color);">
+                                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary);">800K+</div>
+                                <div style="font-size: 0.78rem; color: var(--text-gray);">Étudiants dans le monde</div>
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <div
+                                style="background: white; border-radius: 14px; padding: 14px 24px;
+                                        box-shadow: 0 4px 15px rgba(0,0,0,0.07); border: 1px solid var(--border-color);">
+                                <div style="font-size: 1.5rem; font-weight: 700; color: var(--secondary);">35+</div>
+                                <div style="font-size: 0.78rem; color: var(--text-gray);">Années d'impact</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARDS DES PROGRAMMES -->
+                <div class="row g-4">
+
+                    <!-- FLL -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                        <a href="https://www.firstlegoleague.org/" target="_blank" rel="noopener"
+                            class="program-card text-decoration-none d-block h-100"
+                            style="background: white; border-radius: 20px; padding: 2rem; border: 2px solid #e0e0e0; transition: all 0.3s ease; position: relative; overflow: hidden;"
+                            onmouseover="this.style.borderColor='var(--primary)'; this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(163,208,68,0.2)'"
+                            onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                            <div style="position: absolute; top: 0; left: 0; right: 0; height: 5px;
+                                        background: linear-gradient(90deg, #FFA500, #FFD700);
+                                        border-radius: 20px 20px 0 0;"></div>
+                            <div style="background: #fffbf0; border: 2px solid #FFE0A0; border-radius: 16px;
+                                        width: 90px; height: 90px; display: flex; align-items: center; justify-content: center;
+                                        margin: 0 auto 1.5rem; padding: 12px;">
+                                <img src="../assets/images/fll-logo.png" alt="Logo FIRST LEGO League"
+                                    style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h3 class="h5 mb-1 text-center" style="color: var(--text-dark);">FIRST LEGO League</h3>
+                            <p class="small text-center mb-3" style="color: #FFA500; font-weight: 600;">
+                                <i class="fas fa-child me-1"></i>5–16 ans
+                            </p>
+                            <p class="mb-3 text-center" style="color: var(--text-gray); font-size: 0.9rem;">
+                                Apprentissage STEM concret avec la robotique LEGO. Développe la résolution de problèmes
+                                et l'esprit d'équipe.
+                            </p>
+                            <div class="text-center">
+                                <span style="color: var(--primary); font-size: 0.85rem; font-weight: 500;">
+                                    <i class="fas fa-external-link-alt me-1"></i>En savoir plus
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- FTC -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <a href="https://www.firstinspires.org/robotics/ftc" target="_blank" rel="noopener"
+                            class="program-card text-decoration-none d-block h-100"
+                            style="background: white; border-radius: 20px; padding: 2rem; border: 2px solid #e0e0e0; transition: all 0.3s ease; position: relative; overflow: hidden;"
+                            onmouseover="this.style.borderColor='var(--primary)'; this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(163,208,68,0.2)'"
+                            onmouseout="this.style.borderColor='#e0e0e0'; this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                            <div style="position: absolute; top: 0; left: 0; right: 0; height: 5px;
+                                        background: linear-gradient(90deg, #4a90d9, #7bb8f5);
+                                        border-radius: 20px 20px 0 0;"></div>
+                            <div style="background: #f0f6ff; border: 2px solid #b8d4f5; border-radius: 16px;
+                                        width: 90px; height: 90px; display: flex; align-items: center; justify-content: center;
+                                        margin: 0 auto 1.5rem; padding: 12px;">
+                                <img src="../assets/images/ftc-logo.png" alt="Logo FIRST Tech Challenge"
+                                    style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h3 class="h5 mb-1 text-center" style="color: var(--text-dark);">FIRST Tech Challenge</h3>
+                            <p class="small text-center mb-3" style="color: #4a90d9; font-weight: 600;">
+                                <i class="fas fa-user-graduate me-1"></i>12–18 ans
+                            </p>
+                            <p class="mb-3 text-center" style="color: var(--text-gray); font-size: 0.9rem;">
+                                Concevoir, construire et programmer des robots pour des défis en alliance avec des
+                                applications réelles.
+                            </p>
+                            <div class="text-center">
+                                <span style="color: var(--primary); font-size: 0.85rem; font-weight: 500;">
+                                    <i class="fas fa-external-link-alt me-1"></i>En savoir plus
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- FRC — Card mise en avant -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <a href="https://www.firstinspires.org/robotics/frc" target="_blank" rel="noopener"
+                            class="program-card featured text-decoration-none d-block h-100"
+                            style="background: linear-gradient(145deg, #faf5ff, #f3e8ff); border-radius: 20px; padding: 2rem; border: 2px solid var(--secondary); transition: all 0.3s ease; position: relative; overflow: hidden;"
+                            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 40px rgba(146,55,212,0.25)'"
+                            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+                            <div style="position: absolute; top: 0; left: 0; right: 0; height: 5px;
+                                        background: linear-gradient(90deg, var(--secondary), var(--primary));
+                                        border-radius: 20px 20px 0 0;"></div>
+                            <div style="position: absolute; top: 16px; right: 16px;">
+                                <span style="background: linear-gradient(135deg, var(--secondary), var(--primary));
+                                    color: white; font-size: 0.65rem; font-weight: 700;
+                                    padding: 4px 10px; border-radius: 20px;
+                                    text-transform: uppercase; letter-spacing: 0.5px;">⭐ Nous sommes ici !</span>
+                            </div>
+                            <div style="background: #f3e8ff; border: 2px solid var(--secondary); border-radius: 16px;
+                                        width: 90px; height: 90px; display: flex; align-items: center; justify-content: center;
+                                        margin: 0 auto 1.5rem; padding: 12px;">
+                                <img src="../assets/images/frc-logo.png" alt="Logo FIRST Robotics Competition"
+                                    style="max-width: 100%; max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h3 class="h5 mb-1 text-center" style="color: var(--secondary);">FIRST Robotics Competition
+                            </h3>
+                            <p class="small text-center mb-3" style="color: var(--primary); font-weight: 600;">
+                                <i class="fas fa-trophy me-1"></i>14–18 ans
+                            </p>
+                            <p class="mb-3 text-center" style="color: var(--text-gray); font-size: 0.9rem;">
+                                Le sport ultime de l'esprit ! Les équipes construisent des robots de plus de 50 kg.
+                                <strong style="color: var(--secondary);">La Team Matrix #11098 est la première équipe
+                                    FRC du Maroc !</strong>
+                            </p>
+                            <div class="text-center">
+                                <span style="color: var(--secondary); font-size: 0.85rem; font-weight: 500;">
+                                    <i class="fas fa-external-link-alt me-1"></i>En savoir plus
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTRE HISTOIRE -->
+        <section class="section-spacing" style="background: var(--bg-lighter);">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                        <h2 class="section-title mb-4">
+                            <span class="gradient-text">Notre Histoire</span>
+                        </h2>
+
+                        <p class="lead mb-4" style="color: var(--text-dark);">
+                            L'aventure de la Team Matrix #11098 a débuté en décembre 2024 avec un rêve ambitieux :
+                            représenter le Maroc et le monde arabe sur la scène mondiale de la robotique.
+                        </p>
+
+                        <p class="mb-4" style="color: var(--text-gray);">
+                            Fondée à Casablanca, notre équipe réunit des étudiants passionnés par la technologie,
+                            l'ingénierie et l'innovation. Sous la guidance de mentors exceptionnels,
+                            nous avons transformé cette vision en réalité.
+                        </p>
+
+                        <p class="mb-4" style="color: var(--text-gray);">
+                            Chaque membre apporte des compétences uniques : programmation, mécanique, électronique,
+                            design,
+                            communication et gestion de projet. Ensemble, nous ne construisons pas seulement des robots
+                            —
+                            nous construisons l'avenir de la robotique au Maroc.
+                        </p>
+
+                        <div class="story-quote">
+                            <i class="fas fa-quote-left mb-3" style="font-size: 2rem; color: var(--primary);"></i>
+                            <p class="fst-italic mb-2" style="color: var(--text-gray);">
+                                « Être la première équipe FRC du Maroc n'est pas seulement un honneur — c'est une
+                                responsabilité.
+                                Nous ouvrons la voie aux générations futures. »
+                            </p>
+                            <p class="text-end fw-bold mb-0" style="color: var(--secondary);">- Team Matrix #11098</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6" data-aos="fade-left">
+                        <div class="p-1"
+                            style="background: var(--secondary-soft); border-radius: 20px; border: 2px solid var(--border-color);">
+                           <img src="../photos/team/ensemble.jpg" style="border-radius:20px">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOS VALEURS -->
+        <section class="section-spacing">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">
+                        <span class="gradient-text">Nos Valeurs</span>
+                    </h2>
+                    <p class="lead">Les principes qui nous guident au quotidien</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3 class="h5 mb-3" style="color: var(--text-dark);">Innovation</h3>
+                            <p class="mb-0" style="color: var(--text-gray);">Repousser constamment les limites de la
+                                créativité et de la technologie</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3 class="h5 mb-3" style="color: var(--text-dark);">Collaboration</h3>
+                            <p class="mb-0" style="color: var(--text-gray);">Travailler ensemble avec respect et
+                                coopération bienveillante</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h3 class="h5 mb-3" style="color: var(--text-dark);">Excellence</h3>
+                            <p class="mb-0" style="color: var(--text-gray);">Viser l'excellence dans chaque aspect de
+                                notre travail</p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3 class="h5 mb-3" style="color: var(--text-dark);">Passion</h3>
+                            <p class="mb-0" style="color: var(--text-gray);">L'amour de la robotique et l'apprentissage
+                                continu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOS MENTORS -->
+        <section class="section-spacing" style="background: var(--bg-lighter);">
+            <div class="container">
+                <div class="text-center mb-5" data-aos="fade-up">
+                    <div class="mb-3">
+                        <span class="badge text-white px-4 py-2"
+                            style="background: linear-gradient(135deg, var(--secondary), var(--primary)); border-radius: 30px;">
+                            <i class="fas fa-user-tie me-2"></i>Nos Guides d'Équipe
+                        </span>
+                    </div>
+                    <h2 class="section-title mb-3">
+                        <span class="gradient-text">Nos Mentors</span>
+                    </h2>
+                    <p class="lead mx-auto" style="max-width: 700px;">
+                        Rencontrez les personnes exceptionnelles qui nous inspirent et nous guident vers l'excellence
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Mentor 1 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+                        <div class="mentor-card" onclick="openMentorModal('mentor1')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/leilaberchane.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">BERCHANE Laila</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-star me-1"></i>Co-fondatrice et responsable des partenariats
+                                stratégiques
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/lailaberchane" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 2 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="mentor-card" onclick="openMentorModal('mentor2')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/berchane imane.png'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">BERCHANE Imane</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-crown me-1"></i>Co-fondatrice et co-PDG
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://www.linkedin.com/in/imane-berchane-84a31b61" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 3 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                        <div class="mentor-card" onclick="openMentorModal('mentor3')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/saad pic.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">SAAD Zabari</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-cogs me-1"></i>Mentor Technique
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/zabarisaad" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 4 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="mentor-card" onclick="openMentorModal('mentor4')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/kenza pic.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">SATRAOUY Kenza</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-tasks me-1"></i>Responsable des Opérations
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/kenza-satraouy-1988b91b3?trk=public_profile_browsemap_profile-result-card_result-card_full-click" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 5 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="mentor-card" onclick="openMentorModal('mentor5')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/younes zirari.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">ZIRARI Youness</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-flask me-1"></i>Responsable du Laboratoire
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/younes-zirari-562a341a5" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 6 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="mentor-card" onclick="openMentorModal('mentor6')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/fatim zahra.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">BENHDACH Fatimazahra</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-lightbulb me-1"></i>Coordination des événements
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/fatima-zahra-benhdach-5bba34181" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 7 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                        <div class="mentor-card" onclick="openMentorModal('mentor7')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/yasser pic.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">BOUALLAM Yasser</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-megaphone me-1"></i>Coordinateur Marketing
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/bouallamyasser/en" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 8 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="700">
+                        <div class="mentor-card" onclick="openMentorModal('mentor8')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/MEHDI PIC.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">AKKAD EL MAHDI</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-users me-1"></i>Coordinateur mécanique
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mentor 9 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="800">
+                        <div class="mentor-card" onclick="openMentorModal('mentor9')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/yahya pic.jpg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">ZAISSI Yahya</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-handshake me-1"></i>Business et Outreach Coordinateur
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://www.linkedin.com/in/yahya-zaissi-08a02a329?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Mentor 10 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="800">
+                        <div class="mentor-card" onclick="openMentorModal('mentor10')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/DR. Rajaa CHERKAOUI.jpeg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">DR. Rajaa CHERKAOUI</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-handshake me-1"></i>Business
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/raja%C3%A2-cherkaoui-el-moursli-9a8b643" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Mentor 11 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="900">
+                        <div class="mentor-card" onclick="openMentorModal('mentor11')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/Fatima-Zahra Aboukir.jpeg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">Fatima-Zahra Abouki</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-star me-1"></i>Sponsors
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://ma.linkedin.com/in/fatima-zahra-aboukir-ab66a219" class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Mentor 12 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="mentor-card" onclick="openMentorModal('mentor12')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/malak.jpeg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">Malak Bendaoud</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-handshake me-1"></i>Business
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Mentor 13 -->
+                    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="mentor-card" onclick="openMentorModal('mentor13')">
+                            <div class="mentor-avatar"
+                                style="background-image: url('../photos/mentors/hajr.jpeg'); background-size: cover; background-position: center;">
+                            </div>
+                            <h4 class="mb-2" style="color: var(--secondary);">Malak Bendaoud</h4>
+                            <p class="small mb-3" style="color: var(--primary);">
+                                <i class="fas fa-handshake me-1"></i>Business & STEM Student
+                            </p>
+                            <div style="margin-left: 150px;">
+                                <a href="https://www.linkedin.com/in/hajar-zaissi-32a34b317?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+                                    class="social-icon" aria-label="LinkedIn" target="_blank">
+                                    <i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Message de remerciement -->
+                <div class="text-center mt-5 p-4" data-aos="fade-up"
+                    style="background: var(--secondary-soft); border-radius: 20px; border: 2px solid var(--border-color);">
+                    <i class="fas fa-heart mb-3" style="font-size: 3rem; color: #ff5252;"></i>
+                    <h3 class="mb-3" style="color: var(--secondary);">Merci à Nos Mentors</h3>
+                    <p class="lead mb-0" style="color: var(--text-gray);">
+                        Votre guidance, votre patience et votre dévouement sont les piliers de notre succès.
+                        <strong style="color: var(--primary);">Merci !</strong>
+                    </p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- CTA ÉQUIPE -->
+        <section class="section-spacing">
+            <div class="container text-center">
+                <div data-aos="fade-up">
+                    <h2 class="section-title mb-4">
+                        Envie de Découvrir <span class="gradient-text">Notre Équipe ?</span>
+                    </h2>
+                    <p class="lead mb-5">
+                        Rencontrez les talents qui composent la Team Matrix #11098
+                    </p>
+                    <a href="team.html" class="btn btn-primary-modern">
+                        <i class="fas fa-users me-2"></i>Rencontrer l'Équipe
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL MENTOR -->
+    <div class="mentor-modal" id="mentorModal" onclick="if(event.target === this) closeMentorModal()">
+        <div class="mentor-modal-content">
+            <button class="mentor-modal-close" onclick="closeMentorModal()">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="mentor-modal-header">
+                <div class="mentor-avatar" id="modalAvatar"
+                    style="width: 120px; height: 120px; font-size: 3rem; margin: 0 auto 1.5rem;">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3 class="mb-2" style="color: var(--secondary);" id="modalName">Nom du Mentor</h3>
+                <p class="mb-0" style="color: var(--primary);" id="modalRole">
+                    <i class="fas fa-star me-2"></i>Rôle
+                </p>
+            </div>
+
+            <div class="mentor-modal-body">
+                <div class="mb-4">
+                    <h5 class="mb-3" style="color: var(--primary);">
+                        <i class="fas fa-user-circle me-2"></i>À Propos
+                    </h5>
+                    <p style="color: var(--text-gray);" id="modalBio">La biographie sera chargée ici...</p>
+                </div>
+
+                <div class="mb-4">
+                    <h5 class="mb-3" style="color: var(--primary);">
+                        <i class="fas fa-star me-2"></i>Spécialités
+                    </h5>
+                    <div class="d-flex flex-wrap gap-2" id="modalSpecialties"></div>
+                </div>
+
+                <div class="p-3"
+                    style="background: var(--secondary-soft); border-radius: 15px; border-left: 4px solid var(--secondary);">
+                    <i class="fas fa-quote-left mb-2" style="font-size: 1.5rem; color: var(--secondary);"></i>
+                    <p class="fst-italic mb-0" style="color: var(--text-gray);" id="modalQuote">La citation sera chargée
+                        ici...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer-custom py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="mb-3">
+                        <span class="team-number-nav">#11098</span>
+                        <span class="team-name-nav">MATRIX</span>
+                    </h3>
+                    <p class="text-gray mb-3">Première équipe FRC du Maroc, construisant l'avenir de la robotique.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/matrix.frc" class="social-icon" aria-label="Instagram"
+                            target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@matrix.frc" class="social-icon" aria-label="Tiktok"
+                            target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.linkedin.com/showcase/matrixfrc/" class="social-icon" aria-label="LinkedIn"
+                            target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/@matrixFRC" class="social-icon" aria-label="YouTube"
+                            target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="footer-link">Accueil</a></li>
+                        <li class="mb-2"><a href="about.html" class="footer-link">À Propos</a></li>
+                        <li class="mb-2"><a href="team.html" class="footer-link">Équipe</a></li>
+                        <li class="mb-2"><a href="sponsors.html" class="footer-link">Sponsors</a></li>
+                        <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Ressources</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="../soon.html" class="footer-link">Dossier de Presse</a></li>
+                        <li class="mb-2"><a href="../soon.html" class="footer-link">Galerie Médias</a></li>
+                        <li class="mb-2"><a href="../soon.html" class="footer-link">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3" style="color: var(--primary);">Contact</h5>
+                    <ul class="list-unstyled text-gray">
+                        <li class="mb-3">
+                            <i class="fas fa-map-marker-alt me-2" style="color: var(--secondary);"></i>
+                            11, Angle Rue Chatilla et Saria Bnou Zounaim, Palmier, Casablanca, Maroc
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-envelope me-2" style="color: var(--secondary);"></i>
+                            <a href="mailto:matrix.frcteam@gmail.com" class="footer-link">
+                                matrix.frcteam@gmail.com
+                            </a>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-phone me-2" style="color: var(--secondary);"></i>
+                            <a href="tel:+212776660410" class="footer-link">+212 776-660410</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border-color: rgba(146, 55, 212, 0.2); margin: 2.5rem 0;">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="text-gray mb-0">&copy; 2026 Team Matrix #11098. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="text-gray mb-0">
+                        Fait avec <span style="color: var(--secondary);">❤</span> à Casablanca
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut" style="display: none;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/about_fr.js"></script>
+
+</body>
+
+</html>
